@@ -1,0 +1,47 @@
+{
+  "muril": {
+    "macro_f1": 0.5160807347902451,
+    "accuracy": 0.6909975669099757,
+    "per_class": {
+      "Against": {
+        "f1": 0.23529411764705882,
+        "precision": 0.16,
+        "recall": 0.4444444444444444
+      },
+      "Favour": {
+        "f1": 0.5286343612334802,
+        "precision": 0.3870967741935484,
+        "recall": 0.8333333333333334
+      },
+      "None": {
+        "f1": 0.7843137254901961,
+        "precision": 0.9523809523809523,
+        "recall": 0.6666666666666666
+      }
+    },
+    "confusion_matrix": [
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        2,
+        60,
+        10
+      ],
+      [
+        19,
+        91,
+        220
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "translated_dev_macro_f1_for_comparison": 0.5828770722372494,
+    "gap_vs_translated_dev": -0.0668
+  }
+}
