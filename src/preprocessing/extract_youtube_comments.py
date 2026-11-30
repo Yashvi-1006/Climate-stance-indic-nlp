@@ -67,6 +67,24 @@ SEARCH_QUERIES = [
     "বাংলাদেশ জলবায়ু পরিবর্তন প্রভাব",
     "climate change Hindi news",
     "global warming Bengali news",
+    # Additional queries added after the first extraction pass returned
+    # only 119 comments (well short of the 500-600 target) -- broader
+    # and more varied phrasing to surface more distinct videos.
+    "ग्लोबल वार्मिंग समाचार",
+    "जलवायु परिवर्तन डिबेट",
+    "climate change denial India",
+    "ग्लोबल वार्मिंग सच या झूठ",
+    "জলবায়ু পরিবর্তন নিয়ে বিতর্ক",
+    "গ্লোবাল ওয়ার্মিং সত্যি না মিথ্যা",
+    "ভারত জলবায়ু পরিবর্তন",
+    "climate change effects India Hindi",
+    "বাংলাদেশ আবহাওয়া পরিবর্তন",
+    "जलवायु संकट भारत",
+    "পরিবেশ দূষণ জলবায়ু",
+    "global warming reality Hindi",
+    "জলবায়ু পরিবর্তন ভিডিও",
+    "ग्लोबल वार्मिंग प्रभाव भारत",
+    "আবহাওয়া পরিবর্তন সংকট",
 ]
 
 # Very rough Unicode-range presence check -- NOT a claim of accurate
@@ -137,10 +155,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--api_key", required=True)
     ap.add_argument("--target_count", type=int, default=600)
-    ap.add_argument("--videos_per_query", type=int, default=5)
-    ap.add_argument("--comments_per_video", type=int, default=80)
+    ap.add_argument("--videos_per_query", type=int, default=10)
+    ap.add_argument("--comments_per_video", type=int, default=150)
     ap.add_argument("--batch_size", type=int, default=25,
                      help="Comments per manual-labeling batch file")
+    ap.add_argument("--resume", action="store_true",
+                     help="Load any existing youtube_comments_raw.csv first and "
+                          "add newly found comments on top of it, instead of "
+                          "starting over from zero and losing a previous "
+                          "partial run's results.")
     args = ap.parse_args()
 
     os.makedirs(os.path.dirname(RAW_OUT_PATH), exist_ok=True)
@@ -148,6 +171,14 @@ def main():
 
     all_rows = []
     seen_texts = set()
+
+    if args.resume and os.path.exists(RAW_OUT_PATH):
+        import csv as _csv
+        with open(RAW_OUT_PATH, "r", encoding="utf-8-sig") as f:
+            existing = list(_csv.DictReader(f))
+        all_rows.extend(existing)
+        seen_texts.update(row["text"] for row in existing)
+        print(f"Resumed with {len(all_rows)} comments already collected from a previous run.")
 
     for query in SEARCH_QUERIES:
         print(f"\nSearching: {query}")
