@@ -1,0 +1,133 @@
+{
+  "total_comments_extracted": 600,
+  "total_items_labeled_across_batches": 600,
+  "total_3way_agreed": 411,
+  "overall_agreement_rate": 0.685,
+  "per_batch": {
+    "1": {
+      "n_items": 25,
+      "n_agreed": 19,
+      "agreement_rate": 0.76
+    },
+    "2": {
+      "n_items": 25,
+      "n_agreed": 20,
+      "agreement_rate": 0.8
+    },
+    "3": {
+      "n_items": 25,
+      "n_agreed": 24,
+      "agreement_rate": 0.96
+    },
+    "4": {
+      "n_items": 25,
+      "n_agreed": 17,
+      "agreement_rate": 0.68
+    },
+    "5": {
+      "n_items": 25,
+      "n_agreed": 19,
+      "agreement_rate": 0.76
+    },
+    "6": {
+      "n_items": 25,
+      "n_agreed": 20,
+      "agreement_rate": 0.8
+    },
+    "7": {
+      "n_items": 25,
+      "n_agreed": 23,
+      "agreement_rate": 0.92
+    },
+    "8": {
+      "n_items": 25,
+      "n_agreed": 14,
+      "agreement_rate": 0.56
+    },
+    "9": {
+      "n_items": 25,
+      "n_agreed": 15,
+      "agreement_rate": 0.6
+    },
+    "10": {
+      "n_items": 25,
+      "n_agreed": 18,
+      "agreement_rate": 0.72
+    },
+    "11": {
+      "n_items": 25,
+      "n_agreed": 11,
+      "agreement_rate": 0.44
+    },
+    "12": {
+      "n_items": 25,
+      "n_agreed": 13,
+      "agreement_rate": 0.52
+    },
+    "13": {
+      "n_items": 25,
+      "n_agreed": 12,
+      "agreement_rate": 0.48
+    },
+    "14": {
+      "n_items": 25,
+      "n_agreed": 14,
+      "agreement_rate": 0.56
+    },
+    "15": {
+      "n_items": 25,
+      "n_agreed": 18,
+      "agreement_rate": 0.72
+    },
+    "16": {
+      "n_items": 25,
+      "n_agreed": 19,
+      "agreement_rate": 0.76
+    },
+    "17": {
+      "n_items": 25,
+      "n_agreed": 15,
+      "agreement_rate": 0.6
+    },
+    "18": {
+      "n_items": 25,
+      "n_agreed": 10,
+      "agreement_rate": 0.4
+    },
+    "19": {
+      "n_items": 25,
+      "n_agreed": 23,
+      "agreement_rate": 0.92
+    },
+    "20": {
+      "n_items": 25,
+      "n_agreed": 24,
+      "agreement_rate": 0.96
+    },
+    "21": {
+      "n_items": 25,
+      "n_agreed": 21,
+      "agreement_rate": 0.84
+    },
+    "22": {
+      "n_items": 25,
+      "n_agreed": 18,
+      "agreement_rate": 0.72
+    },
+    "23": {
+      "n_items": 25,
+      "n_agreed": 11,
+      "agreement_rate": 0.44
+    },
+    "24": {
+      "n_items": 25,
+      "n_agreed": 13,
+      "agreement_rate": 0.52
+    }
+  },
+  "label_distribution": {
+    "None": 330,
+    "Favour": 72,
+    "Against": 9
+  }
+}
