@@ -1,0 +1,49 @@
+{
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "approach": "zero-shot prompting, no fine-tuning -- EXPLORATORY ONLY, not deployed",
+  "n_samples": 200,
+  "full_dev_set_size": 784,
+  "macro_f1": 0.3554328005878899,
+  "accuracy": 0.38,
+  "per_class": {
+    "Against": {
+      "f1": 0.35294117647058826,
+      "precision": 0.22857142857142856,
+      "recall": 0.7741935483870968
+    },
+    "Favour": {
+      "f1": 0.5153374233128835,
+      "precision": 0.5384615384615384,
+      "recall": 0.49411764705882355
+    },
+    "None": {
+      "f1": 0.19801980198019803,
+      "precision": 0.5882352941176471,
+      "recall": 0.11904761904761904
+    }
+  },
+  "confusion_matrix": [
+    [
+      24,
+      7,
+      0
+    ],
+    [
+      36,
+      42,
+      7
+    ],
+    [
+      45,
+      29,
+      10
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "Against",
+    "Favour",
+    "None"
+  ],
+  "unparseable_fallback_count": 0,
+  "total_inference_time_seconds": 23.8
+}
