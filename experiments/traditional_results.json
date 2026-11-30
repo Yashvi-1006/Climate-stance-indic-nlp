@@ -1,0 +1,668 @@
+{
+  "tfidf_logistic_regression_smote": {
+    "macro_f1": 0.5339731887654996,
+    "accuracy": 0.5625,
+    "per_class": {
+      "Against": {
+        "f1": 0.4329004329004329,
+        "precision": 0.45045045045045046,
+        "recall": 0.4166666666666667
+      },
+      "Favour": {
+        "f1": 0.5953757225433526,
+        "precision": 0.5754189944134078,
+        "recall": 0.6167664670658682
+      },
+      "None": {
+        "f1": 0.5736434108527132,
+        "precision": 0.5873015873015873,
+        "recall": 0.5606060606060606
+      }
+    },
+    "confusion_matrix": [
+      [
+        50,
+        42,
+        28
+      ],
+      [
+        26,
+        206,
+        102
+      ],
+      [
+        35,
+        110,
+        185
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "train_time_seconds": 3.42,
+    "used_smote": true,
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.5495401507171218,
+        "accuracy": 0.5688775510204082,
+        "per_class": {
+          "Against": {
+            "f1": 0.48214285714285715,
+            "precision": 0.5192307692307693,
+            "recall": 0.45
+          },
+          "Favour": {
+            "f1": 0.5872093023255814,
+            "precision": 0.5706214689265536,
+            "recall": 0.6047904191616766
+          },
+          "None": {
+            "f1": 0.5792682926829268,
+            "precision": 0.5828220858895705,
+            "recall": 0.5757575757575758
+          }
+        },
+        "confusion_matrix": [
+          [
+            27,
+            20,
+            13
+          ],
+          [
+            11,
+            101,
+            55
+          ],
+          [
+            14,
+            56,
+            95
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      },
+      "bengali": {
+        "macro_f1": 0.5192754138531296,
+        "accuracy": 0.5561224489795918,
+        "per_class": {
+          "Against": {
+            "f1": 0.3865546218487395,
+            "precision": 0.3898305084745763,
+            "recall": 0.38333333333333336
+          },
+          "Favour": {
+            "f1": 0.603448275862069,
+            "precision": 0.580110497237569,
+            "recall": 0.6287425149700598
+          },
+          "None": {
+            "f1": 0.5678233438485805,
+            "precision": 0.5921052631578947,
+            "recall": 0.5454545454545454
+          }
+        },
+        "confusion_matrix": [
+          [
+            23,
+            22,
+            15
+          ],
+          [
+            15,
+            105,
+            47
+          ],
+          [
+            21,
+            54,
+            90
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      }
+    }
+  },
+  "tfidf_linear_svm_smote": {
+    "macro_f1": 0.5232557809654762,
+    "accuracy": 0.5573979591836735,
+    "per_class": {
+      "Against": {
+        "f1": 0.411214953271028,
+        "precision": 0.46808510638297873,
+        "recall": 0.36666666666666664
+      },
+      "Favour": {
+        "f1": 0.6005586592178771,
+        "precision": 0.56282722513089,
+        "recall": 0.6437125748502994
+      },
+      "None": {
+        "f1": 0.5579937304075235,
+        "precision": 0.577922077922078,
+        "recall": 0.5393939393939394
+      }
+    },
+    "confusion_matrix": [
+      [
+        44,
+        46,
+        30
+      ],
+      [
+        19,
+        215,
+        100
+      ],
+      [
+        31,
+        121,
+        178
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "train_time_seconds": 0.13,
+    "used_smote": true,
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.5311662894135173,
+        "accuracy": 0.5612244897959183,
+        "per_class": {
+          "Against": {
+            "f1": 0.4339622641509434,
+            "precision": 0.5,
+            "recall": 0.38333333333333336
+          },
+          "Favour": {
+            "f1": 0.6067415730337079,
+            "precision": 0.5714285714285714,
+            "recall": 0.6467065868263473
+          },
+          "None": {
+            "f1": 0.5527950310559007,
+            "precision": 0.5668789808917197,
+            "recall": 0.5393939393939394
+          }
+        },
+        "confusion_matrix": [
+          [
+            23,
+            20,
+            17
+          ],
+          [
+            8,
+            108,
+            51
+          ],
+          [
+            15,
+            61,
+            89
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      },
+      "bengali": {
+        "macro_f1": 0.5155414908579465,
+        "accuracy": 0.5535714285714286,
+        "per_class": {
+          "Against": {
+            "f1": 0.3888888888888889,
+            "precision": 0.4375,
+            "recall": 0.35
+          },
+          "Favour": {
+            "f1": 0.5944444444444444,
+            "precision": 0.5544041450777202,
+            "recall": 0.6407185628742516
+          },
+          "None": {
+            "f1": 0.5632911392405063,
+            "precision": 0.5894039735099338,
+            "recall": 0.5393939393939394
+          }
+        },
+        "confusion_matrix": [
+          [
+            21,
+            26,
+            13
+          ],
+          [
+            11,
+            107,
+            49
+          ],
+          [
+            16,
+            60,
+            89
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      }
+    }
+  },
+  "tfidf_logistic_regression_no_smote": {
+    "macro_f1": 0.4721330254257357,
+    "accuracy": 0.5586734693877551,
+    "per_class": {
+      "Against": {
+        "f1": 0.2328767123287671,
+        "precision": 0.6538461538461539,
+        "recall": 0.14166666666666666
+      },
+      "Favour": {
+        "f1": 0.6046511627906976,
+        "precision": 0.5566750629722922,
+        "recall": 0.6616766467065869
+      },
+      "None": {
+        "f1": 0.5788712011577424,
+        "precision": 0.554016620498615,
+        "recall": 0.6060606060606061
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        55,
+        48
+      ],
+      [
+        0,
+        221,
+        113
+      ],
+      [
+        9,
+        121,
+        200
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "train_time_seconds": 1.71,
+    "used_smote": false,
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.48402177921628725,
+        "accuracy": 0.5612244897959183,
+        "per_class": {
+          "Against": {
+            "f1": 0.2702702702702703,
+            "precision": 0.7142857142857143,
+            "recall": 0.16666666666666666
+          },
+          "Favour": {
+            "f1": 0.6086956521739131,
+            "precision": 0.5572139303482587,
+            "recall": 0.6706586826347305
+          },
+          "None": {
+            "f1": 0.5730994152046783,
+            "precision": 0.5536723163841808,
+            "recall": 0.593939393939394
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            26,
+            24
+          ],
+          [
+            0,
+            112,
+            55
+          ],
+          [
+            4,
+            63,
+            98
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      },
+      "bengali": {
+        "macro_f1": 0.4598408764207149,
+        "accuracy": 0.5561224489795918,
+        "per_class": {
+          "Against": {
+            "f1": 0.19444444444444445,
+            "precision": 0.5833333333333334,
+            "recall": 0.11666666666666667
+          },
+          "Favour": {
+            "f1": 0.6005509641873278,
+            "precision": 0.5561224489795918,
+            "recall": 0.6526946107784432
+          },
+          "None": {
+            "f1": 0.5845272206303725,
+            "precision": 0.5543478260869565,
+            "recall": 0.6181818181818182
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            29,
+            24
+          ],
+          [
+            0,
+            109,
+            58
+          ],
+          [
+            5,
+            58,
+            102
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      }
+    }
+  },
+  "tfidf_linear_svm_no_smote": {
+    "macro_f1": 0.5085280599150905,
+    "accuracy": 0.5573979591836735,
+    "per_class": {
+      "Against": {
+        "f1": 0.36065573770491804,
+        "precision": 0.5238095238095238,
+        "recall": 0.275
+      },
+      "Favour": {
+        "f1": 0.5991792065663475,
+        "precision": 0.5516372795969773,
+        "recall": 0.655688622754491
+      },
+      "None": {
+        "f1": 0.5657492354740061,
+        "precision": 0.5709876543209876,
+        "recall": 0.5606060606060606
+      }
+    },
+    "confusion_matrix": [
+      [
+        33,
+        52,
+        35
+      ],
+      [
+        11,
+        219,
+        104
+      ],
+      [
+        19,
+        126,
+        185
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "train_time_seconds": 0.08,
+    "used_smote": false,
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.5169948901794602,
+        "accuracy": 0.5612244897959183,
+        "per_class": {
+          "Against": {
+            "f1": 0.38636363636363635,
+            "precision": 0.6071428571428571,
+            "recall": 0.2833333333333333
+          },
+          "Favour": {
+            "f1": 0.6077348066298343,
+            "precision": 0.5641025641025641,
+            "recall": 0.6586826347305389
+          },
+          "None": {
+            "f1": 0.5568862275449101,
+            "precision": 0.5502958579881657,
+            "recall": 0.5636363636363636
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            21,
+            22
+          ],
+          [
+            3,
+            110,
+            54
+          ],
+          [
+            8,
+            64,
+            93
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      },
+      "bengali": {
+        "macro_f1": 0.5008760043740789,
+        "accuracy": 0.5535714285714286,
+        "per_class": {
+          "Against": {
+            "f1": 0.3368421052631579,
+            "precision": 0.45714285714285713,
+            "recall": 0.26666666666666666
+          },
+          "Favour": {
+            "f1": 0.5907859078590786,
+            "precision": 0.5396039603960396,
+            "recall": 0.6526946107784432
+          },
+          "None": {
+            "f1": 0.575,
+            "precision": 0.5935483870967742,
+            "recall": 0.5575757575757576
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            31,
+            13
+          ],
+          [
+            8,
+            109,
+            50
+          ],
+          [
+            11,
+            62,
+            92
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      }
+    }
+  },
+  "fasttext": {
+    "macro_f1": 0.5254784254331757,
+    "accuracy": 0.5778061224489796,
+    "per_class": {
+      "Against": {
+        "f1": 0.3626943005181347,
+        "precision": 0.4794520547945205,
+        "recall": 0.2916666666666667
+      },
+      "Favour": {
+        "f1": 0.6331938633193863,
+        "precision": 0.5926892950391645,
+        "recall": 0.6796407185628742
+      },
+      "None": {
+        "f1": 0.5805471124620061,
+        "precision": 0.5823170731707317,
+        "recall": 0.5787878787878787
+      }
+    },
+    "confusion_matrix": [
+      [
+        35,
+        40,
+        45
+      ],
+      [
+        15,
+        227,
+        92
+      ],
+      [
+        23,
+        116,
+        191
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "train_time_seconds": 1.77,
+    "used_smote": false,
+    "imbalance_technique": "class-weighted loss not natively supported by fasttext library; used disclosed oversampling-via-duplication proxy instead (see script docstring)",
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.5282691273357192,
+        "accuracy": 0.576530612244898,
+        "per_class": {
+          "Against": {
+            "f1": 0.37623762376237624,
+            "precision": 0.4634146341463415,
+            "recall": 0.31666666666666665
+          },
+          "Favour": {
+            "f1": 0.6406685236768802,
+            "precision": 0.5989583333333334,
+            "recall": 0.688622754491018
+          },
+          "None": {
+            "f1": 0.5679012345679012,
+            "precision": 0.5786163522012578,
+            "recall": 0.5575757575757576
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            17,
+            24
+          ],
+          [
+            9,
+            115,
+            43
+          ],
+          [
+            13,
+            60,
+            92
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      },
+      "bengali": {
+        "macro_f1": 0.5221129274121177,
+        "accuracy": 0.5790816326530612,
+        "per_class": {
+          "Against": {
+            "f1": 0.34782608695652173,
+            "precision": 0.5,
+            "recall": 0.26666666666666666
+          },
+          "Favour": {
+            "f1": 0.6256983240223464,
+            "precision": 0.5863874345549738,
+            "recall": 0.6706586826347305
+          },
+          "None": {
+            "f1": 0.592814371257485,
+            "precision": 0.5857988165680473,
+            "recall": 0.6
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            23,
+            21
+          ],
+          [
+            6,
+            112,
+            49
+          ],
+          [
+            10,
+            56,
+            99
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Against",
+          "Favour",
+          "None"
+        ]
+      }
+    }
+  }
+}
