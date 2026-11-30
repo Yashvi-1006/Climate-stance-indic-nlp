@@ -1,0 +1,59 @@
+{
+  "muril": {
+    "macro_f1": 0.5828770722372494,
+    "accuracy": 0.6020408163265306,
+    "per_class": {
+      "Against": {
+        "f1": 0.5078125,
+        "precision": 0.47794117647058826,
+        "recall": 0.5416666666666666
+      },
+      "Favour": {
+        "f1": 0.6261398176291794,
+        "precision": 0.6358024691358025,
+        "recall": 0.6167664670658682
+      },
+      "None": {
+        "f1": 0.6146788990825688,
+        "precision": 0.6203703703703703,
+        "recall": 0.6090909090909091
+      }
+    },
+    "confusion_matrix": [
+      [
+        65,
+        28,
+        27
+      ],
+      [
+        32,
+        206,
+        96
+      ],
+      [
+        39,
+        90,
+        201
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Against",
+      "Favour",
+      "None"
+    ],
+    "per_language": {
+      "hindi": {
+        "macro_f1": 0.5937346664704554,
+        "n": 392
+      },
+      "bengali": {
+        "macro_f1": 0.5718427513882723,
+        "n": 392
+      }
+    },
+    "train_time_seconds": 464.9,
+    "model_name": "google/muril-base-cased",
+    "imbalance_technique": "class-weighted cross-entropy loss (inverse frequency)",
+    "best_checkpoint": "/kaggle/working/Climate-stance-indic-nlp/src/models/transformer/../../../experiments/checkpoints/muril/checkpoint-556"
+  }
+}
